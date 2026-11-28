@@ -1,3 +1,5 @@
+## [1.20.30](https://github.com/RouHim/sensor-display/compare/1.20.29...1.20.30) (2026-11-28)
+
 ## [1.20.29](https://github.com/RouHim/sensor-display/compare/1.20.28...1.20.29) (2026-11-14)
 
 ## [1.20.28](https://github.com/RouHim/sensor-display/compare/1.20.27...1.20.28) (2026-11-07)
